@@ -154,10 +154,6 @@
 </p>
 
 <p align="center">
-  <img alt="Profile Details" width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yamato-snow&theme=tokyonight" />
-</p>
-
-<p align="center">
   <img alt="Contribution Graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night" />
 </p>
 
