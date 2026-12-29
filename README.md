@@ -1,12 +1,12 @@
 <img alt="Welcome To yamato-snow" src="img/header.svg" width="98.2%" height="100%">
 
-# Hi, I'm Yamato 👋
+# こんにちは、やまとです 👋
 
 **製造現場とITの両方を経験した、現場目線のフルスタックエンジニアです。**
 
 ---
 
-## 🚀 About Me
+## 🚀 自己紹介
 
 製造業での実務経験とITの技術を合わせて、 **「現場が使いたくなるシステム」** を作ることを強みとしています。
 2026年9月に独立し、屋号「雪工房」でシステム開発とDX支援をしています。
@@ -16,10 +16,10 @@
 - 🤖 **Claude Code と Codex** を使い分け、調査・実装・レビューまで生成AIを組み込んで開発
 - ✍️ Zennで技術記事を100本以上、本を5冊公開（最新の記事数といいね数は下のバッジ）
 
-[![Zenn Articles](https://badgen.org/img/zenn/yamato_snow/articles?style=flat-square)](https://zenn.dev/yamato_snow)
-[![Zenn Likes](https://badgen.org/img/zenn/yamato_snow/likes?style=flat-square)](https://zenn.dev/yamato_snow)
+[![Zennの記事数](https://badgen.org/img/zenn/yamato_snow/articles?style=flat-square&label=%E8%A8%98%E4%BA%8B%E6%95%B0)](https://zenn.dev/yamato_snow)
+[![Zennのいいね数](https://badgen.org/img/zenn/yamato_snow/likes?style=flat-square&label=%E3%81%84%E3%81%84%E3%81%AD%E6%95%B0)](https://zenn.dev/yamato_snow)
 
-### 💡 What I Do
+### 💡 できること
 
 - **フルスタック開発**：フロントエンド、バックエンド、インフラまで一人で対応
 - **DX支援**：システム発注の判断、業務改善、生成AI活用の伴走 → [dx.snow-ws.com](https://dx.snow-ws.com)
@@ -27,7 +27,7 @@
 
 ---
 
-## 📦 Featured Projects（公開リポジトリ）
+## 📦 公開リポジトリ
 
 | リポジトリ | 内容 | 主な技術 |
 |---|---|---|
@@ -40,7 +40,7 @@
 
 ---
 
-## 📚 Zenn Books
+## 📚 Zennで公開している本
 
 - [Docker ComposeからECS・Fargateへ](https://zenn.dev/yamato_snow/books/compose-to-ecs-fargate)
 - [サクッと始めるPHP業務システム開発](https://zenn.dev/yamato_snow/books/php-gyomu-system)（[サンプルコード](https://github.com/yamato-snow/zenn-php-book-app)）
@@ -50,7 +50,7 @@
 
 ---
 
-## 🏆 Key Achievements（主な実績）
+## 🏆 主な実績
 
 ### 小規模製造業でのDX推進（2024年1月〜2026年9月）
 
@@ -81,9 +81,9 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ 使える技術
 
-### Language
+### 言語
 [![Pythonバッジ](https://img.shields.io/badge/-Python-3776AB.svg?logo=python&style=flat-square&logoColor=white)](https://www.python.org/)
 [![Javaバッジ](https://img.shields.io/badge/-Java-007396.svg?logo=java&style=flat-square&logoColor=white)](https://www.java.com/)
 [![TypeScriptバッジ](https://img.shields.io/badge/-TypeScript-3178C6.svg?logo=typescript&style=flat-square&logoColor=white)](https://www.typescriptlang.org/)
@@ -93,7 +93,7 @@
 [![SQLバッジ](https://img.shields.io/badge/-SQL-4479A1.svg?logo=sql&style=flat-square&logoColor=white)](https://dev.mysql.com/doc/refman/8.0/ja/)
 [![GASバッジ](https://img.shields.io/badge/-Google%20Apps%20Script-4285F4.svg?logo=google&style=flat-square&logoColor=white)](https://developers.google.com/apps-script)
 
-### Framework
+### フレームワーク
 [![FastAPI](https://img.shields.io/badge/-FastAPI-009688.svg?logo=fastapi&style=flat-square&logoColor=white)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/-React-20232A.svg?logo=react&style=flat-square&logoColor=white)](https://react.dev/)
 [![React Native](https://img.shields.io/badge/-React%20Native-20232A.svg?logo=react&style=flat-square&logoColor=white)](https://reactnative.dev/)
@@ -101,32 +101,32 @@
 [![Vue.jsバッジ](https://img.shields.io/badge/-Vue.js-4FC08D.svg?logo=vue.js&style=flat-square&logoColor=white)](https://vuejs.org/)
 [![Spring Bootバッジ](https://img.shields.io/badge/-Spring%20Boot-6DB33F.svg?logo=spring-boot&style=flat-square&logoColor=white)](https://spring.io/projects/spring-boot/)
 
-### Cloud & Infrastructure
+### クラウド・インフラ
 [![AWSバッジ](https://img.shields.io/badge/-AWS-232F3E.svg?logo=amazon-aws&style=flat-square&logoColor=white)](https://aws.amazon.com/)
 [![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020.svg?logo=cloudflare&style=flat-square&logoColor=white)](https://workers.cloudflare.com/)
 [![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4.svg?logo=googlecloud&style=flat-square&logoColor=white)](https://cloud.google.com/)
 [![Terraform](https://img.shields.io/badge/-Terraform-844FBA.svg?logo=terraform&style=flat-square&logoColor=white)](https://www.terraform.io/)
 [![Dockerバッジ](https://img.shields.io/badge/-Docker-2496ED.svg?logo=docker&style=flat-square&logoColor=white)](https://www.docker.com/)
 
-### Database
+### データベース
 [![MySQLバッジ](https://img.shields.io/badge/-MySQL-4479A1.svg?logo=mysql&style=flat-square&logoColor=white)](https://www.mysql.com/)
 [![DynamoDBバッジ](https://img.shields.io/badge/-DynamoDB-4053D6.svg?logo=amazon-dynamodb&style=flat-square&logoColor=white)](https://aws.amazon.com/dynamodb/)
 [![PostgreSQLバッジ](https://img.shields.io/badge/-PostgreSQL-336791.svg?logo=postgresql&style=flat-square&logoColor=white)](https://www.postgresql.org/)
 
-### Tools
+### 開発ツール
 [![Gitバッジ](https://img.shields.io/badge/-Git-F05032.svg?logo=git&style=flat-square&logoColor=white)](https://git-scm.com/)
 [![GitLabバッジ](https://img.shields.io/badge/-GitLab-FC6D26.svg?logo=gitlab&style=flat-square&logoColor=white)](https://gitlab.com/)
 [![Jenkinsバッジ](https://img.shields.io/badge/-Jenkins-D24939.svg?logo=jenkins&style=flat-square&logoColor=white)](https://www.jenkins.io/)
 [![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757.svg?logo=claude&style=flat-square&logoColor=white)](https://claude.com/claude-code)
 [![Codex](https://img.shields.io/badge/-Codex-000000.svg?style=flat-square)](https://openai.com/codex/)
 
-### IoT & Hardware
+### IoT・産業機器
 [![IoTバッジ](https://img.shields.io/badge/-IoT-00979D.svg?logo=internet-of-things&style=flat-square&logoColor=white)](https://en.wikipedia.org/wiki/Internet_of_things)
-[![Industrial Equipmentバッジ](https://img.shields.io/badge/-Industrial%20Equipment-FF6B35.svg?style=flat-square&logoColor=white)]()
+[![Industrial Equipmentバッジ](https://img.shields.io/badge/-%E7%94%A3%E6%A5%AD%E6%A9%9F%E5%99%A8-FF6B35.svg?style=flat-square&logoColor=white)]()
 
 ---
 
-## 📜 Certifications（資格）
+## 📜 資格
 
 - AWS Certified Cloud Practitioner
 - JDLA Deep Learning for GENERAL 2023 #2（G検定）
@@ -134,34 +134,34 @@
 
 ---
 
-## 🏅 GitHub Trophies
+## 🏅 GitHubのトロフィー
 
 <p align="center">
-  <img alt="GitHub Trophies" src="https://github-trophies.vercel.app/?username=yamato-snow&theme=tokyonight&column=5&margin-w=6&margin-h=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
+  <img alt="GitHubのトロフィー" src="https://github-trophies.vercel.app/?username=yamato-snow&theme=tokyonight&column=5&margin-w=6&margin-h=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
 </p>
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHubの活動
 
 <p align="center">
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=yamato-snow&theme=tokyonight" />
+  <img alt="連続記録" src="https://streak-stats.demolab.com/?user=yamato-snow&theme=tokyonight&locale=ja" />
 </p>
 
 <p align="center">
-  <img alt="GitHub Stats" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yamato-snow&theme=tokyonight" />
-  <img alt="Top Languages by Commit" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yamato-snow&theme=tokyonight" />
+  <img alt="GitHubの統計" width="53%" src="https://github-readme-stats-one-bice.vercel.app/api?username=yamato-snow&theme=tokyonight&locale=ja&show_icons=true&hide=contribs&include_all_commits=true" />
+  <img alt="よく使う言語" width="44%" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=yamato-snow&theme=tokyonight&locale=ja&layout=compact" />
 </p>
 
 <p align="center">
   <img alt="直近1か月のGitHub活動量（1日ごとの回数）" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night&custom_title=%E7%9B%B4%E8%BF%911%E3%81%8B%E6%9C%88%E3%81%AEGitHub%E6%B4%BB%E5%8B%95%E9%87%8F%EF%BC%881%E6%97%A5%E3%81%94%E3%81%A8%E3%81%AE%E5%9B%9E%E6%95%B0%EF%BC%89" />
 </p>
 
-[![github-chart](https://github-chart.vercel.app/api?user=yamato-snow)](https://github.com/yamato-snow/github-chart)
+![月ごとの活動量の前年との比較](https://github-chart.vercel.app/api?user=yamato-snow)
 
 ---
 
-## 📫 Contact
+## 📫 連絡先
 
 お仕事のご相談は、下のサイトの問い合わせフォームからお願いします。
 
@@ -169,4 +169,4 @@
 - **ホームページ制作:** [https://snow-ws.com](https://snow-ws.com)
 - **技術ブログ（Zenn）:** [https://zenn.dev/yamato_snow](https://zenn.dev/yamato_snow)
 
-[![Github](https://img.shields.io/badge/--FFFFFF?style=social&logo=github&label=Follow%20yamato-snow)](https://github.com/yamato-snow)
+[![Github](https://img.shields.io/badge/--FFFFFF?style=social&logo=github&label=%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E3%81%99%E3%82%8B)](https://github.com/yamato-snow)
