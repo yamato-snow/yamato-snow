@@ -149,8 +149,8 @@
 </p>
 
 <p align="center">
-  <img alt="GitHubの統計" width="53%" src="https://github-readme-stats-one-bice.vercel.app/api?username=yamato-snow&theme=tokyonight&locale=ja&show_icons=true&hide=contribs&include_all_commits=true" />
-  <img alt="よく使う言語" width="44%" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=yamato-snow&theme=tokyonight&locale=ja&layout=compact" />
+  <img alt="GitHubの統計" width="53%" src="https://github-readme-stats-fast.vercel.app/api?username=yamato-snow&theme=tokyonight&locale=ja&show_icons=true&hide=contribs&hide_rank=true&card_width=467" />
+  <img alt="よく使う言語" width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yamato-snow&theme=tokyonight&locale=ja&layout=compact" />
 </p>
 
 <p align="center">
