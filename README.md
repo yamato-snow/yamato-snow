@@ -136,7 +136,9 @@
 
 ## 🏅 GitHubのトロフィー
 
-<img alt="GitHubのトロフィー" src="img/cards/trophies.svg" width="100%" />
+<p align="center">
+  <img alt="GitHubのトロフィー" src="https://github-trophies.vercel.app/?username=yamato-snow&theme=tokyonight&column=5&margin-w=6&margin-h=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
+</p>
 
 ---
 

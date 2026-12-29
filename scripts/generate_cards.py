@@ -1,4 +1,4 @@
-"""プロフィール README に載せる日本語の画像5枚を、GitHub の公開データから作る。
+"""プロフィール README に載せる日本語の画像4枚を、GitHub の公開データから作る。
 
 使い方: GITHUB_TOKEN=... python3 scripts/generate_cards.py
 標準ライブラリだけで動く。途中で失敗したときは、前の画像を残したまま終わる。
@@ -20,21 +20,6 @@ TODAY = datetime.now(timezone(timedelta(hours=9))).date()
 
 BG, LINE, TITLE, TEXT, SUB, ACCENT = "#1a1b27", "#2f334d", "#70a5fd", "#c0caf5", "#7dcfc0", "#bf91f3"
 FONT = "'Hiragino Sans','Noto Sans JP','Noto Sans CJK JP','Yu Gothic UI',Meiryo,sans-serif"
-RANK_COLOR = {"S": "#ffc777", "A": "#4fd6be", "B": "#7dcfff", "C": "#a9b1d6", "-": "#565f89"}
-
-# 名前, 単位, C・B・A・S に届く数
-TROPHIES = [
-    ("活動回数", "回", (100, 1000, 3000, 10000)),
-    ("1日の最多", "回", (10, 30, 100, 500)),
-    ("最長の連続", "日", (7, 20, 50, 100)),
-    ("リポジトリ", "個", (1, 10, 30, 50)),
-    ("使った言語", "種類", (1, 4, 7, 10)),
-    ("プルリクエスト", "件", (1, 10, 50, 200)),
-    ("issue", "件", (1, 10, 30, 100)),
-    ("スター", "個", (1, 10, 30, 100)),
-    ("フォロワー", "人", (1, 10, 50, 100)),
-    ("GitHub歴", "年", (1, 3, 5, 10)),
-]
 
 
 def graphql(query, **variables):
@@ -119,14 +104,13 @@ def fetch():
         current += 1
         cursor_day -= timedelta(days=1)
 
-    years = TODAY.year - created.year - ((TODAY.month, TODAY.day) < (created.month, created.day))
     return {
-        "location": user["location"] or "", "created": created, "years": years,
+        "location": user["location"] or "", "created": created,
         "followers": user["followers"]["totalCount"], "repos": len(repos),
         "stars": sum(repo["stargazerCount"] for repo in repos),
         "pr": base["pr"]["issueCount"], "issue": base["issue"]["issueCount"],
         "commits": commits, "days": days, "total": sum(days.values()),
-        "best": max(days.values()), "current": current, "longest": longest,
+        "current": current, "longest": longest,
         "languages": sorted(((n, s, c) for n, (s, c) in languages.items()), key=lambda x: -x[1]),
     }
 
@@ -179,31 +163,6 @@ def activity_card(d):
         if count == top:
             p.append(text(x + 16, 200 - height - 5, f"{count:,}", 13, TEXT, "end"))
     return card(850, 236, "GitHubの活動", p)
-
-
-def trophy_card(d):
-    values = [d["total"], d["best"], d["longest"], d["repos"], len(d["languages"]),
-              d["pr"], d["issue"], d["stars"], d["followers"], d["years"]]
-    p = [text(28, 42, "トロフィー", 20, TITLE, weight=700), text(822, 42, "ランクは S・A・B・C の4段階", 14, SUB, "end")]
-    for i, ((name, unit, steps), value) in enumerate(zip(TROPHIES, values)):
-        x, y = 20 + (i % 5) * 164, 60 + (i // 5) * 152
-        reached = sum(value >= step for step in steps)
-        rank = "-CBAS"[reached]
-        color, cx = RANK_COLOR[rank], x + 77
-        p.append(f'<rect x="{x}" y="{y}" width="154" height="142" rx="6" fill="none" stroke="{LINE}"/>')
-        p.append(text(cx, y + 25, name, 15, TEXT, "middle", 600))
-        p.append(f'<g fill="none" stroke="{color}" stroke-width="4"><path d="M{cx-22} {y+43}h-12q0 20 17 21"/>'
-                 f'<path d="M{cx+22} {y+43}h12q0 20 -17 21"/></g>'
-                 f'<path d="M{cx-23} {y+37}h46v14q0 24 -18 27v7h10v7h-30v-7h10v-7q-18 -3 -18 -27z" fill="{color}"/>')
-        p.append(text(cx, y + 64, rank, 22, BG, "middle", 700))
-        p.append(text(cx, y + 114, f"{value:,}{unit}", 15, color, "middle", 700))
-        # 帯は、次のランクまでの進み具合（S は満タン）
-        low = steps[reached - 1] if reached else 0
-        rate = 1 if reached == 4 else (value - low) / (steps[reached] - low)
-        p.append(f'<rect x="{x+17}" y="{y+125}" width="120" height="5" rx="2.5" fill="{LINE}"/>')
-        if rate:
-            p.append(f'<rect x="{x+17}" y="{y+125}" width="{max(5, 120*rate):.1f}" height="5" rx="2.5" fill="{color}"/>')
-    return card(850, 374, "GitHubのトロフィー", p)
 
 
 def stats_card(d):
@@ -265,7 +224,7 @@ def graph_card(d):
 
 def main():
     data = fetch()
-    cards = {"activity": activity_card, "trophies": trophy_card, "stats": stats_card,
+    cards = {"activity": activity_card, "stats": stats_card,
              "languages": language_card, "graph": graph_card}
     images = {name: build(data) for name, build in cards.items()}
     for svg in images.values():
