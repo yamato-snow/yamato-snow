@@ -13,8 +13,8 @@
 
 - 🏭 **製造業** → **陸上自衛隊** → **SES企業** → **製造業のDX推進** → **フリーランス（現在）**
 - 🎓 働きながらサイバー大学 IT総合学部を卒業（2024年3月）
-- 🤖 **生成AI（Claude Code、Cursor）** を日々の開発に使用
-- ✍️ Zennで技術記事を102本公開、累計いいね1,100以上（2026年12月時点）
+- 🤖 **Claude Code と Codex** を使い分け、調査・実装・レビューまで生成AIを組み込んで開発
+- ✍️ Zennで技術記事を100本以上、本を5冊公開（最新の記事数といいね数は下のバッジ）
 
 [![Zenn Articles](https://badgen.org/img/zenn/yamato_snow/articles?style=flat-square)](https://zenn.dev/yamato_snow)
 [![Zenn Likes](https://badgen.org/img/zenn/yamato_snow/likes?style=flat-square)](https://zenn.dev/yamato_snow)
@@ -118,7 +118,7 @@
 [![GitLabバッジ](https://img.shields.io/badge/-GitLab-FC6D26.svg?logo=gitlab&style=flat-square&logoColor=white)](https://gitlab.com/)
 [![Jenkinsバッジ](https://img.shields.io/badge/-Jenkins-D24939.svg?logo=jenkins&style=flat-square&logoColor=white)](https://www.jenkins.io/)
 [![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757.svg?logo=claude&style=flat-square&logoColor=white)](https://claude.com/claude-code)
-[![Cursorバッジ](https://img.shields.io/badge/-Cursor-000000.svg?logo=cursor&style=flat-square&logoColor=white)](https://cursor.sh/)
+[![Codex](https://img.shields.io/badge/-Codex-000000.svg?style=flat-square)](https://openai.com/codex/)
 
 ### IoT & Hardware
 [![IoTバッジ](https://img.shields.io/badge/-IoT-00979D.svg?logo=internet-of-things&style=flat-square&logoColor=white)](https://en.wikipedia.org/wiki/Internet_of_things)
