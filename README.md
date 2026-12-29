@@ -154,7 +154,7 @@
 </p>
 
 <p align="center">
-  <img alt="Contribution Graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night" />
+  <img alt="直近1か月のGitHub活動量（1日ごとの回数）" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night&custom_title=%E7%9B%B4%E8%BF%911%E3%81%8B%E6%9C%88%E3%81%AEGitHub%E6%B4%BB%E5%8B%95%E9%87%8F%EF%BC%881%E6%97%A5%E3%81%94%E3%81%A8%E3%81%AE%E5%9B%9E%E6%95%B0%EF%BC%89" />
 </p>
 
 [![github-chart](https://github-chart.vercel.app/api?user=yamato-snow)](https://github.com/yamato-snow/github-chart)
