@@ -1,55 +1,65 @@
-<img alt="SNQ-2001" src="img/header.svg" width="98.2%" height="100%">
+<img alt="Welcome To yamato-snow" src="img/header.svg" width="98.2%" height="100%">
 
 # Hi, I'm Yamato 👋
 
-**製造現場とIT技術を融合させた、現場目線のDX推進者**
+**製造現場とITの両方を経験した、現場目線のフルスタックエンジニアです。**
 
 ---
 
 ## 🚀 About Me
 
-製造業での実務経験とIT技術を融合させ、 **「現場が使いたくなるシステム」** を作ることを強みとするフルスタックエンジニアです。
+製造業での実務経験とITの技術を合わせて、 **「現場が使いたくなるシステム」** を作ることを強みとしています。
+2026年9月に独立し、屋号「雪工房」でシステム開発とDX支援をしています。
 
-- 🏭 **製造業** → 自衛隊 → **SES企業** → **製造業DX推進**
-- 💼 現在：小規模製造業でDX推進担当
-- 🎯 **IT環境ゼロの製造現場**で、社内システム基盤をゼロから構築
-- 🤖 **生成AI（Cursor, Claude）** を活用した高生産性開発を実践
+- 🏭 **製造業** → **陸上自衛隊** → **SES企業** → **製造業のDX推進** → **フリーランス（現在）**
+- 🎓 働きながらサイバー大学 IT総合学部を卒業（2024年3月）
+- 🤖 **生成AI（Claude Code、Cursor）** を日々の開発に使用
+- ✍️ Zennで技術記事を102本公開、累計いいね1,100以上（2026年12月時点）
 
 ### 💡 What I Do
 
-- **製造業DX推進**：IoT導入、データ可視化、業務効率化
-- **フルスタック開発**：フロントエンド/バックエンド/インフラの一気通貫対応
-- **ゼロからの基盤構築**：企画～開発～運用まで単独で実施
+- **フルスタック開発**：フロントエンド、バックエンド、インフラまで一人で対応
+- **DX支援**：システム発注の判断、業務改善、生成AI活用の伴走 → [dx.snow-ws.com](https://dx.snow-ws.com)
+- **ホームページ制作** → [snow-ws.com](https://snow-ws.com)
+
+---
+
+## 📦 Featured Projects（公開リポジトリ）
+
+| リポジトリ | 内容 | 主な技術 |
+|---|---|---|
+| [report-insight](https://github.com/yamato-snow/report-insight) | 現場報告書をLLMで構造化・要約し、過去事例をRAGで検索するシステム（架空の会社を題材にしたポートフォリオ） | FastAPI, pgvector, ECS Fargate, Terraform |
+| [oneonone-pocket-showcase](https://github.com/yamato-snow/oneonone-pocket-showcase) | 小規模事業者向け1on1支援ツールの公開版 | FastAPI, HTMX, Neon, Firebase Auth |
+| [skills-registry](https://github.com/yamato-snow/skills-registry) | Skillsパッケージを登録・検索・配布するレジストリの設計検証 | Python, Next.js, Docker |
+| [snow-portal-architecture](https://github.com/yamato-snow/snow-portal-architecture) | クライアントポータルの設計判断の解説（ソースコードなし） | Cloudflare Workers, Hono, D1, R2 |
+| [libecity_snap](https://github.com/yamato-snow/libecity_snap) | イベントの写真を1つのアルバムに集める共有アプリ | Next.js, Turso, Prisma, S3 |
+| [fudosan-soba-checker](https://github.com/yamato-snow/fudosan-soba-checker) | 国交省の実取引データから不動産の割安度を判定するローカルツール | FastAPI, HTMX |
+
+---
+
+## 📚 Zenn Books
+
+- [Docker ComposeからECS・Fargateへ](https://zenn.dev/yamato_snow/books/compose-to-ecs-fargate)
+- [サクッと始めるPHP業務システム開発](https://zenn.dev/yamato_snow/books/php-gyomu-system)（[サンプルコード](https://github.com/yamato-snow/zenn-php-book-app)）
+- [現場で育てるRAG](https://zenn.dev/yamato_snow/books/rag-lifecycle-guide)（無料）
+- [そうだ リリース、しよう。](https://zenn.dev/yamato_snow/books/release-with-claude-code)（無料）
+- [Python × Flutter（Flet）で作るクロスプラットフォームアプリ開発](https://zenn.dev/yamato_snow/books/d73aa2bdd15c44)
 
 ---
 
 ## 🏆 Key Achievements（主な実績）
 
-### 小規模製造業でのDX推進
+### 小規模製造業でのDX推進（2024年1月〜2026年9月）
 
-**IT環境ゼロの製造現場で、社内システム基盤を構築**
+**IT環境が整っていない製造現場で、社内システムの基盤をゼロから構築しました。**
 
-#### 1. **社内システム基盤の構築**
-- 社内LAN環境の整備・運用設計
-- NASサーバー構築によるセキュアなデプロイ環境確立
-- WiFi環境整備（産業機器の安定接続を実現）
-- 社内PC・エンドユーザーの管理体制確立
+- **基盤の整備**：社内LAN、WiFi、NASサーバー、社内PCの管理
+- **IoTとデータ収集**：ダイカストマシンからのデータ収集アプリと、稼働状況のダッシュボードの開発
+- **業務の自動化**：Google SpreadsheetとGASを使ったツールの開発
 
-#### 2. **IoT導入とデータ収集基盤**
-- **複数の産業機器へのIoT導入**（ダイカストマシン）
-- リアルタイムデータ収集アプリケーション開発（Python）
-- 稼働状況可視化ダッシュボード構築（Next.js）
-- データに基づく意思決定の土台を確立
+**使用技術：** Python, FastAPI, Next.js, TypeScript, Google Spreadsheet/GAS, NAS Server
 
-#### 3. **業務効率化ツール開発**
-- Google Spreadsheet・GAS活用による業務自動化
-- 現場の作業効率を大幅に改善
-
-**使用技術：** Python, Next.js, TypeScript, Google Spreadsheet/GAS, NAS Server, WiFi Infrastructure
-
----
-
-### SES企業でのシステム開発経験
+### SES企業でのシステム開発（2022年4月〜2024年1月）
 
 #### プロジェクト1：大手企業向け統合API基盤構築
 - AWS環境でのセキュアなAPI基盤構築
@@ -81,12 +91,18 @@
 [![GASバッジ](https://img.shields.io/badge/-Google%20Apps%20Script-4285F4.svg?logo=google&style=flat-square&logoColor=white)](https://developers.google.com/apps-script)
 
 ### Framework
+[![FastAPI](https://img.shields.io/badge/-FastAPI-009688.svg?logo=fastapi&style=flat-square&logoColor=white)](https://fastapi.tiangolo.com/)
+[![React](https://img.shields.io/badge/-React-20232A.svg?logo=react&style=flat-square&logoColor=white)](https://react.dev/)
+[![React Native](https://img.shields.io/badge/-React%20Native-20232A.svg?logo=react&style=flat-square&logoColor=white)](https://reactnative.dev/)
 [![Next.jsバッジ](https://img.shields.io/badge/-Next.js-000000.svg?logo=next.js&style=flat-square&logoColor=white)](https://nextjs.org/)
 [![Vue.jsバッジ](https://img.shields.io/badge/-Vue.js-4FC08D.svg?logo=vue.js&style=flat-square&logoColor=white)](https://vuejs.org/)
 [![Spring Bootバッジ](https://img.shields.io/badge/-Spring%20Boot-6DB33F.svg?logo=spring-boot&style=flat-square&logoColor=white)](https://spring.io/projects/spring-boot/)
 
 ### Cloud & Infrastructure
 [![AWSバッジ](https://img.shields.io/badge/-AWS-232F3E.svg?logo=amazon-aws&style=flat-square&logoColor=white)](https://aws.amazon.com/)
+[![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-F38020.svg?logo=cloudflare&style=flat-square&logoColor=white)](https://workers.cloudflare.com/)
+[![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4.svg?logo=googlecloud&style=flat-square&logoColor=white)](https://cloud.google.com/)
+[![Terraform](https://img.shields.io/badge/-Terraform-844FBA.svg?logo=terraform&style=flat-square&logoColor=white)](https://www.terraform.io/)
 [![Dockerバッジ](https://img.shields.io/badge/-Docker-2496ED.svg?logo=docker&style=flat-square&logoColor=white)](https://www.docker.com/)
 
 ### Database
@@ -98,6 +114,7 @@
 [![Gitバッジ](https://img.shields.io/badge/-Git-F05032.svg?logo=git&style=flat-square&logoColor=white)](https://git-scm.com/)
 [![GitLabバッジ](https://img.shields.io/badge/-GitLab-FC6D26.svg?logo=gitlab&style=flat-square&logoColor=white)](https://gitlab.com/)
 [![Jenkinsバッジ](https://img.shields.io/badge/-Jenkins-D24939.svg?logo=jenkins&style=flat-square&logoColor=white)](https://www.jenkins.io/)
+[![Claude Code](https://img.shields.io/badge/-Claude%20Code-D97757.svg?logo=claude&style=flat-square&logoColor=white)](https://claude.com/claude-code)
 [![Cursorバッジ](https://img.shields.io/badge/-Cursor-000000.svg?logo=cursor&style=flat-square&logoColor=white)](https://cursor.sh/)
 
 ### IoT & Hardware
@@ -106,12 +123,15 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📜 Certifications（資格）
 
-<img alt="Top Langs" height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yamato-snow&layout=compact&count_private=true&show_icons=true&theme=tokyonight" />
-<img alt="github stats" height="150px" src="https://github-readme-stats.vercel.app/api?username=yamato-snow&count_private=true&show_icons=true&show_icons=true&theme=tokyonight" />
+- AWS Certified Cloud Practitioner
+- JDLA Deep Learning for GENERAL 2023 #2（G検定）
+- Python 3 エンジニア認定基礎試験
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=yamato-snow&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+---
+
+## 📊 GitHub Activity
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yamato-snow&theme=2077)
 
@@ -119,42 +139,12 @@
 
 ---
 
-## 💪 My Strengths（強み）
-
-1. **製造現場を理解したDX推進**
-- 製造業での実務経験により、現場の課題を肌感覚で理解
-- 「現場が使いたくなるシステム」を設計・実装できる
-
-2. **ゼロからの構築力**
-- IT環境未整備の状態から社内基盤を構築した実績
-- 企画～開発～運用まで一気通貫で対応
-
-3. **生成AI時代の高生産性開発**
-- Cursor、Claudeなどの生成AIツールを日常的に活用
-- 大幅な開発効率化を実現
-
-4. **小規模組織での実行力**
-- 限られたリソースで大きなインパクトを創出
-- リソースが限られた環境での問題解決力
-
----
-
-## 🎯 What I'm Looking For（求める環境）
-
-- **製造業DX推進**、**DXコンサル**、**社内SE（DX部門）** などの職種
-- より大規模で複雑なDXプロジェクトへの挑戦
-- チームでのDX推進経験を積みたい
-- リモートワーク可、出張対応可
-
----
-
 ## 📫 Contact
 
+お仕事のご相談は、下のサイトの問い合わせフォームからお願いします。
+
+- **DX支援・システムの相談:** [https://dx.snow-ws.com](https://dx.snow-ws.com)
+- **ホームページ制作:** [https://snow-ws.com](https://snow-ws.com)
 - **技術ブログ（Zenn）:** [https://zenn.dev/yamato_snow](https://zenn.dev/yamato_snow)
-- **GitHub:** [https://github.com/yamato-snow](https://github.com/yamato-snow)
 
 [![Github](https://img.shields.io/badge/--FFFFFF?style=social&logo=github&label=Follow%20yamato-snow)](https://github.com/yamato-snow)
-
----
-
-**🌟 Let's connect and build something great together!**
