@@ -136,28 +136,20 @@
 
 ## 🏅 GitHubのトロフィー
 
-<p align="center">
-  <img alt="GitHubのトロフィー" src="https://github-trophies.vercel.app/?username=yamato-snow&theme=tokyonight&column=5&margin-w=6&margin-h=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
-</p>
+<img alt="GitHubのトロフィー" src="img/cards/trophies.svg" width="100%" />
 
 ---
 
 ## 📊 GitHubの活動
 
-<p align="center">
-  <img alt="連続記録" src="https://streak-stats.demolab.com/?user=yamato-snow&theme=tokyonight&locale=ja" />
+<img alt="GitHubの活動" src="img/cards/activity.svg" width="100%" />
+
+<p>
+  <img alt="公開リポジトリの統計" src="img/cards/stats.svg" width="49%" />
+  <img alt="よく使う言語" src="img/cards/languages.svg" width="49%" />
 </p>
 
-<p align="center">
-  <img alt="GitHubの統計" width="53%" src="https://github-readme-stats-fast.vercel.app/api?username=yamato-snow&theme=tokyonight&locale=ja&show_icons=true&hide=contribs&hide_rank=true&card_width=467" />
-  <img alt="よく使う言語" width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=yamato-snow&theme=tokyonight&locale=ja&layout=compact" />
-</p>
-
-<p align="center">
-  <img alt="直近1か月のGitHub活動量（1日ごとの回数）" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night&custom_title=%E7%9B%B4%E8%BF%911%E3%81%8B%E6%9C%88%E3%81%AEGitHub%E6%B4%BB%E5%8B%95%E9%87%8F%EF%BC%881%E6%97%A5%E3%81%94%E3%81%A8%E3%81%AE%E5%9B%9E%E6%95%B0%EF%BC%89" />
-</p>
-
-![月ごとの活動量の前年との比較](https://github-chart.vercel.app/api?user=yamato-snow)
+<img alt="直近1か月の活動" src="img/cards/graph.svg" width="100%" />
 
 ---
 

@@ -1,0 +1,31 @@
+name: プロフィール画像の更新
+
+on:
+  schedule:
+    - cron: "17 21 * * *" # 毎朝 6:17（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cards
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 画像を作る
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_cards.py
+      - name: 変わっていれば保存する
+        run: |
+          git add img/cards
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "プロフィール画像を更新します"
+          git push
