@@ -16,6 +16,9 @@
 - 🤖 **生成AI（Claude Code、Cursor）** を日々の開発に使用
 - ✍️ Zennで技術記事を102本公開、累計いいね1,100以上（2026年12月時点）
 
+[![Zenn Articles](https://badgen.org/img/zenn/yamato_snow/articles?style=flat-square)](https://zenn.dev/yamato_snow)
+[![Zenn Likes](https://badgen.org/img/zenn/yamato_snow/likes?style=flat-square)](https://zenn.dev/yamato_snow)
+
 ### 💡 What I Do
 
 - **フルスタック開発**：フロントエンド、バックエンド、インフラまで一人で対応
@@ -131,9 +134,32 @@
 
 ---
 
+## 🏅 GitHub Trophies
+
+<p align="center">
+  <img alt="GitHub Trophies" src="https://github-trophies.vercel.app/?username=yamato-snow&theme=tokyonight&column=5&margin-w=6&margin-h=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" />
+</p>
+
+---
+
 ## 📊 GitHub Activity
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yamato-snow&theme=2077)
+<p align="center">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=yamato-snow&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="GitHub Stats" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yamato-snow&theme=tokyonight" />
+  <img alt="Top Languages by Commit" width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yamato-snow&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="Profile Details" width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yamato-snow&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="Contribution Graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=yamato-snow&theme=tokyo-night" />
+</p>
 
 [![github-chart](https://github-chart.vercel.app/api?user=yamato-snow)](https://github.com/yamato-snow/github-chart)
 
