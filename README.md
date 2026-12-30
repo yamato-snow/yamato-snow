@@ -31,6 +31,8 @@
 
 | リポジトリ | 内容 | 主な技術 |
 |---|---|---|
+| [vision-overlay-demo](https://github.com/yamato-snow/vision-overlay-demo)（[動くデモ](https://vision-overlay-demo.pages.dev)） | 物体検出の結果を映像に重ね、計測値との誤差を調べる評価ツールの見本。検出はブラウザの中で動き、映像を外へ送らない | JavaScript, ONNX Runtime Web, YOLOX, Cloudflare Pages |
+| [width-witness](https://github.com/yamato-snow/width-witness) | HTMLの横はみ出しを画面幅1pxごとに調べ、画像とPlaywrightのテストを書き出すCLI | JavaScript, Playwright |
 | [report-insight](https://github.com/yamato-snow/report-insight) | 現場報告書をLLMで構造化・要約し、過去事例をRAGで検索するシステム（架空の会社を題材にしたポートフォリオ） | FastAPI, pgvector, ECS Fargate, Terraform |
 | [oneonone-pocket-showcase](https://github.com/yamato-snow/oneonone-pocket-showcase) | 小規模事業者向け1on1支援ツールの公開版 | FastAPI, HTMX, Neon, Firebase Auth |
 | [skills-registry](https://github.com/yamato-snow/skills-registry) | Skillsパッケージを登録・検索・配布するレジストリの設計検証 | Python, Next.js, Docker |
@@ -87,9 +89,9 @@
 [![Pythonバッジ](https://img.shields.io/badge/-Python-3776AB.svg?logo=python&style=flat-square&logoColor=white)](https://www.python.org/)
 [![Javaバッジ](https://img.shields.io/badge/-Java-007396.svg?logo=java&style=flat-square&logoColor=white)](https://www.java.com/)
 [![TypeScriptバッジ](https://img.shields.io/badge/-TypeScript-3178C6.svg?logo=typescript&style=flat-square&logoColor=white)](https://www.typescriptlang.org/)
-[![JavaScriptバッジ](https://img.shields.io/badge/-JavaScript-F7DF1E.svg?logo=javascript&style=flat-square&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![HTMLバッジ](https://img.shields.io/badge/-HTML5-E34F26.svg?logo=html5&style=flat-square&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML)
-[![CSSバッジ](https://img.shields.io/badge/-CSS3-1572B6.svg?logo=css3&style=flat-square&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScriptバッジ](https://img.shields.io/badge/-JavaScript-F7DF1E.svg?logo=javascript&style=flat-square&logoColor=black)](https://developer.mozilla.org/ja/docs/Web/JavaScript)
+[![HTMLバッジ](https://img.shields.io/badge/-HTML5-E34F26.svg?logo=html5&style=flat-square&logoColor=white)](https://developer.mozilla.org/ja/docs/Web/HTML)
+[![CSSバッジ](https://img.shields.io/badge/-CSS3-1572B6.svg?logo=css3&style=flat-square&logoColor=white)](https://developer.mozilla.org/ja/docs/Web/CSS)
 [![SQLバッジ](https://img.shields.io/badge/-SQL-4479A1.svg?logo=sql&style=flat-square&logoColor=white)](https://dev.mysql.com/doc/refman/8.0/ja/)
 [![GASバッジ](https://img.shields.io/badge/-Google%20Apps%20Script-4285F4.svg?logo=google&style=flat-square&logoColor=white)](https://developers.google.com/apps-script)
 
@@ -121,8 +123,8 @@
 [![Codex](https://img.shields.io/badge/-Codex-000000.svg?style=flat-square)](https://openai.com/codex/)
 
 ### IoT・産業機器
-[![IoTバッジ](https://img.shields.io/badge/-IoT-00979D.svg?logo=internet-of-things&style=flat-square&logoColor=white)](https://en.wikipedia.org/wiki/Internet_of_things)
-[![Industrial Equipmentバッジ](https://img.shields.io/badge/-%E7%94%A3%E6%A5%AD%E6%A9%9F%E5%99%A8-FF6B35.svg?style=flat-square&logoColor=white)]()
+[![IoTバッジ](https://img.shields.io/badge/-IoT-00979D.svg?logo=internet-of-things&style=flat-square&logoColor=white)](https://ja.wikipedia.org/wiki/モノのインターネット)
+![産業機器バッジ](https://img.shields.io/badge/-%E7%94%A3%E6%A5%AD%E6%A9%9F%E5%99%A8-FF6B35.svg?style=flat-square&logoColor=white)
 
 ---
 
